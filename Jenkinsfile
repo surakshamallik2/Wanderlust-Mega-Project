@@ -126,9 +126,9 @@ pipeline {
         stage("Docker: Push to DockerHub"){
             steps{
                 script{
-                    docker_push("wanderlust-backend-beta", "${params.BACKEND_DOCKER_TAG}", "trainwithshubham", "dockerhubcred")
+                    docker_push("wanderlust-backend-beta", "${params.BACKEND_DOCKER_TAG}", "raksha142000", "dockerhubcred")
 
-                    docker_push("wanderlust-frontend-beta", "${params.FRONTEND_DOCKER_TAG}", "trainwithshubham", "dockerhubcred")
+                    docker_push("wanderlust-frontend-beta", "${params.FRONTEND_DOCKER_TAG}", "raksha142000", "dockerhubcred")
                 }
             }
         }
